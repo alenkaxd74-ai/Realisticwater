@@ -2,9 +2,11 @@
 	"required": true,
 	"package": "com.example.realwater.mixin",
 	"compatibilityLevel": "JAVA_25",
-	"mixins": [
-		"ExampleMixin"
-	],
+	  "mixins": [
+    "FlowingFluidMixin",
+    "ExampleMixin"
+  ],
+
 	"injectors": {
 		"defaultRequire": 1
 	},
